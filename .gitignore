@@ -1,0 +1,27 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bot runtime data — contains transcripts, screenshots, pinned memory.
+# Everything the bot writes is personal/sensitive and must stay local.
+data/
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Stray Windows artifact (`> nul` creates a literal file on accident)
+nul

@@ -1,0 +1,37 @@
+{
+  "name": "tsetsobot",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Telegram bridge to a Claude Code session — chat with a senior manual QA engineer + senior software engineer from your phone.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node --env-file=.env bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "claude",
+    "claude-code",
+    "claude-agent-sdk",
+    "anthropic",
+    "manual-qa",
+    "playwright",
+    "axe-core",
+    "lighthouse",
+    "remote-coding"
+  ],
+  "author": "Tsvetoslav Konishev <tsvetoslavkonishev@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0",
+    "grammy": "^1.30.0",
+    "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.3"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}
