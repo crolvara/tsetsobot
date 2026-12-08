@@ -1,0 +1,26 @@
+{
+  "task_id": "XX-000",
+  "title": "Описание на задачата",
+  "assigned_to": "backend-engineer | frontend-engineer | db-engineer | ai-engineer | qa-reviewer | code-reviewer | security-auditor | devops-engineer | documentation-agent | cost-optimizer",
+  "status": "todo | in_progress | review | blocked | done",
+  "depends_on": [],
+  "priority": "high | medium | low",
+  "context": {
+    "spec": "workspace/specs/<feature>.md",
+    "contract": "workspace/architecture/<feature>.md"
+  },
+  "deliverables": [
+    "Какво трябва да бъде направено"
+  ],
+  "acceptance": [
+    "Критерии за приемане"
+  ],
+  "result": "",
+  "history": [
+    {
+      "ts": "2024-01-01T00:00:00Z",
+      "action": "created",
+      "by": "orchestrator"
+    }
+  ]
+}

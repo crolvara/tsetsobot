@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "description": "Telegram bridge to a Claude Code session — chat with a senior manual QA engineer + senior software engineer from your phone.",
+  "description": "Telegram bridge to a Claude Code session - chat with a senior manual QA engineer + senior software engineer from your phone.",
   "main": "bot.js",
   "scripts": {
     "start": "node --env-file=.env bot.js"
